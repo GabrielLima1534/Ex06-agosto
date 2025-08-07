@@ -1,41 +1,30 @@
-package Ex2;
+package Ex1;
 
 import java.util.Scanner;
 
-import Ex2.Produto;
+import Ex1.Pessoa;
 
 public class Main {
+	
+	public static void main(String[] args) {
 
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        System.out.println("Diga o nome do produto: ");
-        
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("speak your name: ");
+		
 		String nome = sc.nextLine();
 		
-		System.out.println("Diga o preço do produto: ");
+		System.out.println("Speak your age: ");
 		
-		double preco = sc.nextDouble();
+		int idade = sc.nextInt();
 		
-		System.out.println("Diga o percentual de desconto: ");
+		Pessoa ps1 = new Pessoa(nome, idade);
 		
-		double porcentagem = sc.nextDouble();
+		System.out.println(ps1.toString());
+		System.out.println(ps1.getIdade());
 		
-		
-		Produto pdt1 = new Produto(nome, preco);
-		
-		pdt1.aplicarDesconto(porcentagem);
+				
+	}
 
-
-		
-		System.out.println(pdt1.toString());
-        System.out.println("Preço final com desconto: " + pdt1.getPreco());
-		
-		
-		
-
-
-        sc.close(); // Boa prática: fechar o scanner após o uso
-    }
 }
 
