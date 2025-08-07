@@ -2,7 +2,6 @@ package Ex2;
 
 import java.util.Scanner;
 
-import Ex1.Pessoa;
 import Ex2.Produto;
 
 public class Main {
@@ -39,3 +38,4 @@ public class Main {
         sc.close(); // Boa prática: fechar o scanner após o uso
     }
 }
+
